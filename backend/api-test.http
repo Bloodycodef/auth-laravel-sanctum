@@ -1,0 +1,18 @@
+### REGISTER USER
+POST http://127.0.0.1:8000/api/register
+Content-Type: application/json
+
+{
+    "name": "Wahyu",
+    "email": "wahyu@mail.com",
+    "password": "123456"
+}
+
+### LOGIN USER
+POST http://127.0.0.1:8000/api/login
+Content-Type: application/json
+
+{
+    "email": "wahyu@mail.com",
+    "password": "123456"
+}
